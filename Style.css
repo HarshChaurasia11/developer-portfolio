@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Preahvihear&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #11071f;
+}
+
+header {
+    background-color: #1A0B2E;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70vw;
+    margin: auto;
+    padding: 3vh;
+
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    color: white;
+
+}
+
+nav ul li {
+    padding-left: 8vw;
+    justify-content: space-between;
+    font-size: 20px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    margin-left: 20px;
+}
+
+main {
+    width: 80vw;
+    margin: auto;
+}
+
+.one {
+    margin-left: 20vw;
+    margin-top: 10vh;
+    display: flex;
+    z-index: 5;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.intro {
+    font-size: 19px;
+    padding-bottom: 7vh;
+    display: inline;
+    color: white;
+    font-family: "Preahvihear", sans-serif;
+}
+
+.name {
+    display: inline;
+    color: #7127BA;
+}
+
+.two{
+    position: relative;
+    height: 45vh;
+}
+
+.me {
+    position: absolute;
+    top: -45px;
+    left: 11vw;
+    z-index: 10;
+}
+
+.meGradient{
+    position: absolute;
+    top: -125px;
+    left: 7vw;
+}
+
+.who{
+    position: absolute;
+    color: white;
+    font-family: "Preahvihear", sans-serif;
+    left: 30vw;
+    top: -5vh;
+}
+
+.whos{
+    text-decoration: underline dotted 0.5px white;
+    font-size: 17px;
+}
+
+.whos_answer{
+    font-size: 50px;
+}
+
+.logic{
+    color: #7127BA;
+    border: 2px solid rgba(255, 255, 255, 0.722);
+    padding: 0px 8px;
+    border-radius: 100%;
+}
+
+.whos_answer_because{
+    font-size: 11px;
+}
+
+.three{
+    width: 70vw;
+    margin: auto;
+    color: white;
+    font-family: "Preahvihear", sans-serif;
+}
+
+.introhead{
+    font-size: 55px;
+}
+
+.placed{
+    font-size: 25px;
+
+}
+
+.three a:visited{
+    color: #1877F2;
+    text-decoration: none;
+}
+
+.four{
+    color: white;
+    padding: 50px;
+    width: 70vw;
+    margin: auto;
+    font-size: 35px;
+}
+
+.five{
+    min-height: 70vh;
+    color: white;
+    position: relative;
+    width: 70vw;
+    margin: auto;
+    padding: 20px;
+}
+
+.five_gradient_cover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.five_head1{
+    position: absolute;
+    top: 13vh;
+    font-size: 40px;
+    font-family: "Preahvihear", sans-serif;
+}
+
+.box1_background{
+    position: absolute;
+    top: 25vh;
+    left: 0;
+}
+
+.box1_logo{
+    position: absolute;
+    top: 32vh;
+    left: 3vw;
+}
+
+.box2_background{
+    position: absolute;
+    top: 25vh;
+    right: 0;
+}
+
+.box2_logo{
+    position: absolute;
+    top: 33vh;
+    right: 26vw;
+}
+
+.box3_background{
+    position: absolute;
+    top: 52vh;
+    left: 0;
+}
+
+.box3_logo{
+    position: absolute;
+    top: 58vh;
+    left: 3vw;
+}
+
+.box4_background{
+    position: absolute;
+    top: 52vh;
+    right: 0;
+}
+
+.box4_logo{
+    position: absolute;
+    top: 60vh;
+    right: 26vw;
+}
