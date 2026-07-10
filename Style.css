@@ -1,20 +1,24 @@
+/* ========== Google Font ========== */
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Preahvihear&display=swap');
 
-
+/* ========== Global Reset ========== */
 * {
     margin: 0;
     padding: 0;
 }
 
+/* ========== Body Styling ========== */
 body {
     background-color: #11071f;
 }
 
+/* ========== Header Section ========== */
 header {
     background-color: #1A0B2E;
 }
 
+/* ========== Navigation Bar ========== */
 nav {
     display: flex;
     justify-content: space-between;
@@ -25,6 +29,7 @@ nav {
 
 }
 
+/* Navigation Menu */
 nav ul {
     display: flex;
     list-style: none;
@@ -32,6 +37,7 @@ nav ul {
 
 }
 
+/* Navigation Menu Items */
 nav ul li {
     padding-left: 8vw;
     justify-content: space-between;
@@ -40,11 +46,14 @@ nav ul li {
     margin-left: 20px;
 }
 
+
+/* ========== Main Container ========== */
 main {
     width: 80vw;
     margin: auto;
 }
 
+/* Hero Introduction Section (.one) */
 .one {
     margin-left: 20vw;
     margin-top: 10vh;
@@ -54,6 +63,7 @@ main {
     align-items: center;
 }
 
+/* Introduction Text */
 .intro {
     font-size: 19px;
     padding-bottom: 7vh;
@@ -62,16 +72,19 @@ main {
     font-family: "Preahvihear", sans-serif;
 }
 
+/* Highlighted Name */
 .name {
     display: inline;
     color: #7127BA;
 }
 
+/* Profile Section (.two) */
 .two{
     position: relative;
     height: 45vh;
 }
 
+/* Profile Image */
 .me {
     position: absolute;
     top: -45px;
@@ -79,12 +92,14 @@ main {
     z-index: 10;
 }
 
+/* Background Gradient */
 .meGradient{
     position: absolute;
     top: -125px;
     left: 7vw;
 }
 
+/* About Text */
 .who{
     position: absolute;
     color: white;
@@ -93,15 +108,18 @@ main {
     top: -5vh;
 }
 
+/* Subtitle */
 .whos{
     text-decoration: underline dotted 0.5px white;
     font-size: 17px;
 }
 
+/* Main Heading */
 .whos_answer{
     font-size: 50px;
 }
 
+/* Logic Highlight */
 .logic{
     color: #7127BA;
     border: 2px solid rgba(255, 255, 255, 0.722);
@@ -109,10 +127,12 @@ main {
     border-radius: 100%;
 }
 
+/* Description */
 .whos_answer_because{
     font-size: 11px;
 }
 
+/* Software Engineer Section (.three) */
 .three{
     width: 70vw;
     margin: auto;
@@ -120,20 +140,24 @@ main {
     font-family: "Preahvihear", sans-serif;
 }
 
+/* Heading */
 .introhead{
     font-size: 55px;
 }
 
+/* Company Text */
 .placed{
     font-size: 25px;
 
 }
 
+/* Company Link */
 .three a:visited{
     color: #1877F2;
     text-decoration: none;
 }
 
+/* About Me Section (.four) */
 .four{
     color: white;
     padding: 50px;
@@ -142,6 +166,7 @@ main {
     font-size: 35px;
 }
 
+/* Work Experience Section (.five) */
 .five{
     min-height: 70vh;
     color: white;
@@ -151,12 +176,14 @@ main {
     padding: 20px;
 }
 
+/* Background Gradient */
 .five_gradient_cover{
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
+/* Section Heading */
 .five_head1{
     position: absolute;
     top: 13vh;
@@ -164,6 +191,7 @@ main {
     font-family: "Preahvihear", sans-serif;
 }
 
+/* Work Experience Card 1 */
 .box1_background{
     position: absolute;
     top: 25vh;
@@ -176,6 +204,7 @@ main {
     left: 3vw;
 }
 
+/* Work Experience Card 2 */
 .box2_background{
     position: absolute;
     top: 25vh;
@@ -188,6 +217,7 @@ main {
     right: 26vw;
 }
 
+/* Work Experience Card 3 */
 .box3_background{
     position: absolute;
     top: 52vh;
@@ -200,6 +230,7 @@ main {
     left: 3vw;
 }
 
+/* Work Experience Card 4 */
 .box4_background{
     position: absolute;
     top: 52vh;
