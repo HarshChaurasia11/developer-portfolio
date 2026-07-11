@@ -18,6 +18,7 @@
 /* ========== Body Styling ========== */
 body {
     background-color: var(--backgroundColor);
+    color: var(--textColor);
 }
 
 /* ========== Header Section ========== */
@@ -143,6 +144,32 @@ nav ul li {
 }
 
 
+.two{
+    position: absolute;
+    top: 70%;
+    font-family: "Preahvihear";
+    margin: 150px;
+    font-size: 22px;
+}
+
+.current_position{
+    font-size: 50px;
+}
+
+.three{
+    position: absolute;
+    top: 200%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.skilllogo{
+    position: relative;
+    width: 700px;
+    height: 700px;
+}
+
+
 @media only screen and (max-width: 850px) {
 
     .one{
@@ -173,13 +200,35 @@ nav ul li {
     .smallIntro{
         font-size: 15px;
         text-align: center;
-        margin-top: 0px;
+        
+    }
+
+    .same_1{
+        position: relative;
+        top: -120px;
     }
 
     .intro{
         position: absolute;
         top: 22vh;
-        left: 450px;
+        left: 410px;
+    }
+
+    .two{
+        top: 120vh;
+        margin: 80px;
+        font-size: 18px;
+    }
+
+    .current_position{
+        font-size: 35px;
+    }
+
+    .skilllogo{
+        margin-top: 100px;
+        height: 350px;
+        width: 400px;
     }
 
 }
+
