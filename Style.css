@@ -165,8 +165,24 @@ nav ul li {
 
 .skilllogo{
     position: relative;
-    width: 700px;
-    height: 700px;
+    width: 800px;
+    height: 600px;
+}
+
+.contact{
+    position: absolute;
+    top: 250%;
+    max-width: 70vw;
+    margin-left: 15vw;
+    font-family: "Preahvihear";
+}
+
+.contact_head{
+    font-size: 35px;
+}
+
+.contact_discription{
+    font-size: 20px;
 }
 
 
